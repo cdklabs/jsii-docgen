@@ -16,6 +16,7 @@ export enum RosettaVersionLines {
   V5_8,
   V5_9,
   V6_0,
+  V7_1,
 }
 
 export interface RosettaPeerDependencyOptions {

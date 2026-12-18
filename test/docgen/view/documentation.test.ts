@@ -41,6 +41,10 @@ test('package installation does not run lifecycle hooks, includes optional depen
   const beacon = path.join(workdir, 'hook-ran-unexpected');
   try {
 
+    // install the optional peer dep before attempting the package. This has to happen before it is declared as an
+    // optional peer dependency below, because npm 11 does not install a package that is an optional peer.
+    child.execSync('npm install --no-save cdk8s@^1.10.76', { cwd: workdir });
+
     // inject a postinstall hook
     manifest.scripts.postinstall = `touch ${beacon}`;
     // inject an optional peer dependency
@@ -49,11 +53,8 @@ test('package installation does not run lifecycle hooks, includes optional depen
     // write out the new manifest file...
     await fs.writeFile(manifestPath, JSON.stringify(manifest));
 
-    // ensure the optional peer dep is installed before attempting yarn package...
-    child.execSync('npm install --no-save cdk8s', { cwd: workdir });
-
-    // create the package
-    child.execSync('yarn package', { cwd: workdir });
+    // create the package (the fixture is an npm project)
+    child.execSync('npm run package', { cwd: workdir });
 
     // this should succeed because the failure script should be ignored
     const docs = await Documentation.forPackage(
@@ -251,26 +252,26 @@ describe('go', () => {
 
 test('throws uninstallable error on dependency conflict', async () => {
   // this package declares a fixed peerDependency on constructs, which conflicts with its other dependencies
-  return expect(Documentation.forPackage('cdk8s-mongo-sts@0.0.5', { verbose: false })).rejects.toThrowError(UnInstallablePackageError);
+  return expect(Documentation.forPackage('cdk8s-mongo-sts@0.0.5', { verbose: false })).rejects.toThrow(UnInstallablePackageError);
 });
 
 test('throws uninstallable error on missing spec in dependencies', async () => {
   // this package has a corrupt package.json that doesn't contain a spec for some dependencies
-  return expect(Documentation.forPackage('cdk-codepipeline-bitbucket-build-result-reporter@0.0.7', { verbose: false })).rejects.toThrowError(UnInstallablePackageError);
+  return expect(Documentation.forPackage('cdk-codepipeline-bitbucket-build-result-reporter@0.0.7', { verbose: false })).rejects.toThrow(UnInstallablePackageError);
 });
 
 test('throws corrupt assembly', async () => {
   const docs = await Documentation.forPackage('@epilot/cdk-constructs@1.0.7', { verbose: false });
   // this package accepts an unexported HttpApiProps in a constructor
-  await expect(docs.toMarkdown({ language: Language.TYPESCRIPT })).rejects.toThrowError(CorruptedAssemblyError);
-  await expect(docs.toJson({ language: Language.TYPESCRIPT })).rejects.toThrowError(CorruptedAssemblyError);
+  await expect(docs.toMarkdown({ language: Language.TYPESCRIPT })).rejects.toThrow(CorruptedAssemblyError);
+  await expect(docs.toJson({ language: Language.TYPESCRIPT })).rejects.toThrow(CorruptedAssemblyError);
 });
 
 test('throws corrupt assembly 2', async () => {
   const docs = await Documentation.forPackage('@pahud/cdktf-aws-ecs@v0.1.35', { verbose: false });
   // this package had a peerDependency which underwent a breaking change in a minor version (cdktf.ComplexObject interface was removed)
-  await expect(docs.toMarkdown({ language: Language.TYPESCRIPT })).rejects.toThrowError(CorruptedAssemblyError);
-  await expect(docs.toJson({ language: Language.TYPESCRIPT })).rejects.toThrowError(CorruptedAssemblyError);
+  await expect(docs.toMarkdown({ language: Language.TYPESCRIPT })).rejects.toThrow(CorruptedAssemblyError);
+  await expect(docs.toJson({ language: Language.TYPESCRIPT })).rejects.toThrow(CorruptedAssemblyError);
 });
 
 test('throws corrupted assembly when a peer dependency assembly is missing a type', async () => {
@@ -278,8 +279,8 @@ test('throws corrupted assembly when a peer dependency assembly is missing a typ
   // this package version was built when `IKeyRef` was part of `aws-cdk-lib.aws_kms`. it has since moved into a different modules, making this assembly no longer viable.
   // see https://github.com/aws/aws-cdk/pull/35971
   const docs = await Documentation.forPackage('@aws-cdk/aws-apprunner-alpha@v2.219.0-alpha.0', { verbose: false });
-  await expect(docs.toMarkdown({ language: Language.TYPESCRIPT })).rejects.toThrowError(CorruptedAssemblyError);
-  await expect(docs.toJson({ language: Language.TYPESCRIPT })).rejects.toThrowError(CorruptedAssemblyError);
+  await expect(docs.toMarkdown({ language: Language.TYPESCRIPT })).rejects.toThrow(CorruptedAssemblyError);
+  await expect(docs.toJson({ language: Language.TYPESCRIPT })).rejects.toThrow(CorruptedAssemblyError);
 
 });
 
@@ -287,22 +288,22 @@ test('throws corrupted assembly when a dependency assembly is missing', async ()
 
   // see https://github.com/aws/modern-data-architecture-accelerator/issues/18
   const docs = await Documentation.forPackage('@aws-mdaa/sm-studio-domain-l3-construct@1.2.0', { verbose: false });
-  await expect(docs.toMarkdown({ language: Language.TYPESCRIPT })).rejects.toThrowError(CorruptedAssemblyError);
-  await expect(docs.toJson({ language: Language.TYPESCRIPT })).rejects.toThrowError(CorruptedAssemblyError);
+  await expect(docs.toMarkdown({ language: Language.TYPESCRIPT })).rejects.toThrow(CorruptedAssemblyError);
+  await expect(docs.toJson({ language: Language.TYPESCRIPT })).rejects.toThrow(CorruptedAssemblyError);
 
 });
 
 test('throws unsupported language with invalid config', async () => {
   // package doesn't support Go and should throw with corresponding error
   const docs = await Documentation.forPackage('@aws-cdk/pipelines@v1.144.0', { verbose: false });
-  await expect(docs.toMarkdown({ language: Language.GO })).rejects.toThrowError(LanguageNotSupportedError);
-  await expect(docs.toJson({ language: Language.GO })).rejects.toThrowError(LanguageNotSupportedError);
+  await expect(docs.toMarkdown({ language: Language.GO })).rejects.toThrow(LanguageNotSupportedError);
+  await expect(docs.toJson({ language: Language.GO })).rejects.toThrow(LanguageNotSupportedError);
 });
 
 test('throws transliteration error when tablet was generated before rosetta supported go', async () => {
   const docs = await Documentation.forPackage('aws-cdk-lib@2.16.0', { verbose: false });
-  await expect(docs.toMarkdown({ language: Language.GO })).rejects.toThrowError(TransliterationError);
-  await expect(docs.toJson({ language: Language.GO })).rejects.toThrowError(TransliterationError);
+  await expect(docs.toMarkdown({ language: Language.GO })).rejects.toThrow(TransliterationError);
+  await expect(docs.toJson({ language: Language.GO })).rejects.toThrow(TransliterationError);
 });
 
 test('does not throw if unrelated assembly is corrupted', async () => {

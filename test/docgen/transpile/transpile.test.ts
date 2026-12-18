@@ -45,7 +45,7 @@ describe('language', () => {
   });
 
   test('throw error on unsupported language', () => {
-    expect(() => Language.fromString('unsupported')).toThrowError(/Unsupported language: unsupported. Supported languages are/);
+    expect(() => Language.fromString('unsupported')).toThrow(/Unsupported language: unsupported. Supported languages are/);
   });
 
   test('toString()', () => {

@@ -22,7 +22,7 @@ test('NoSpaceLeftOnDevice error', () => {
   mockSpawn.mockReturnValue(mockChildProcess);
 
   // THEN
-  return expect(npm.install('foo')).rejects.toThrowError(NoSpaceLeftOnDevice);
+  return expect(npm.install('foo')).rejects.toThrow(NoSpaceLeftOnDevice);
 });
 
 test('NpmError error (with JSON error code)', async () => {

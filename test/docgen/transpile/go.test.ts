@@ -97,8 +97,8 @@ describe('go', () => {
     dir = await writeAssemblies({ js: { npm: DEPENDENCY } });
     const docs = await Documentation.forAssembly(CONSUMER, dir);
 
-    await expect(docs.toJson({ language: Language.GO })).rejects.toThrowError(LanguageNotSupportedError);
-    await expect(docs.toMarkdown({ language: Language.GO })).rejects.toThrowError(
+    await expect(docs.toJson({ language: Language.GO })).rejects.toThrow(LanguageNotSupportedError);
+    await expect(docs.toMarkdown({ language: Language.GO })).rejects.toThrow(
       `Go is not a supported target for module: ${DEPENDENCY} ("jsii.targets.go.moduleName" is not configured)`,
     );
   });
