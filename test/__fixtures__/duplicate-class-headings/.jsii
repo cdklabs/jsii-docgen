@@ -98,6 +98,44 @@
       "name": "SomeClass",
       "namespace": "namespace2",
       "symbolId": "lib/namespace2/index:SomeClass"
+    },
+    "duplicate-class-headings.namespace1.Shared": {
+      "assembly": "duplicate-class-headings",
+      "docs": {
+        "stability": "stable",
+        "summary": "Shared class in namespace1."
+      },
+      "fqn": "duplicate-class-headings.namespace1.Shared",
+      "initializer": {
+        "docs": {
+          "stability": "stable"
+        }
+      },
+      "kind": "class",
+      "locationInModule": {
+        "filename": "lib/namespace1/index.ts",
+        "line": 5
+      },
+      "name": "Shared",
+      "namespace": "namespace1",
+      "symbolId": "lib/namespace1/index:Shared"
+    },
+    "duplicate-class-headings.namespace2.Shared": {
+      "assembly": "duplicate-class-headings",
+      "datatype": true,
+      "docs": {
+        "stability": "stable",
+        "summary": "Shared struct in namespace2."
+      },
+      "fqn": "duplicate-class-headings.namespace2.Shared",
+      "kind": "interface",
+      "locationInModule": {
+        "filename": "lib/namespace2/index.ts",
+        "line": 5
+      },
+      "name": "Shared",
+      "namespace": "namespace2",
+      "symbolId": "lib/namespace2/index:Shared"
     }
   },
   "version": "1.0.0"

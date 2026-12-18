@@ -41,6 +41,17 @@ test('same-named classes in different submodules get distinct headings on one pa
   expect(markdown).not.toContain('### UniqueClass (');
 });
 
+test('same-named types in different sections of one page get distinct headings', async () => {
+  const markdown = (await renderAllSubmodules()).render();
+
+  const klass = headingLine(markdown, 'Shared', 'namespace1');
+  const struct = headingLine(markdown, 'Shared', 'namespace2');
+
+  expect(klass).toContain('name="namespace1.Shared"');
+  expect(struct).toContain('name="namespace2.Shared"');
+  expect(markdown).not.toMatch(/^### Shared </m);
+});
+
 test('custom anchor formatter still controls heading ids', async () => {
   const markdown = (await renderAllSubmodules((type) => `custom-${type.id}`)).render();
 
