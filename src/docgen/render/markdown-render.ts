@@ -167,16 +167,26 @@ export class MarkdownRenderer {
     header: { title: string; id: string } = { title: 'API Reference', id: 'api-reference' },
   ): MarkdownDocument {
     const md = new MarkdownDocument({ header: { title: header.title }, id: header.id });
-    md.section(this.visitConstructs(apiRef.constructs));
-    md.section(this.visitStructs(apiRef.structs));
-    md.section(this.visitClasses(apiRef.classes));
-    md.section(this.visitInterfaces(apiRef.interfaces));
-    md.section(this.visitEnums(apiRef.enums));
+    // All five sections render onto the same page, so name collisions must be
+    // detected across all of them, not just within one section.
+    const headings = this.headingsForTypes([
+      ...apiRef.constructs,
+      ...apiRef.structs,
+      ...apiRef.classes,
+      ...apiRef.interfaces,
+      ...apiRef.enums,
+    ]);
+    md.section(this.visitConstructs(apiRef.constructs, headings));
+    md.section(this.visitStructs(apiRef.structs, headings));
+    md.section(this.visitClasses(apiRef.classes, headings));
+    md.section(this.visitInterfaces(apiRef.interfaces, headings));
+    md.section(this.visitEnums(apiRef.enums, headings));
     return md;
   }
 
   public visitConstructs(
     constructs: ConstructSchema[],
+    headings: Map<string, TypeHeading> = this.headingsForTypes(constructs),
   ): MarkdownDocument {
     if (constructs.length === 0) {
       return MarkdownDocument.EMPTY;
@@ -184,13 +194,14 @@ export class MarkdownRenderer {
 
     const md = new MarkdownDocument({ header: { title: 'Constructs' } });
     for (const construct of constructs) {
-      md.section(this.visitConstruct(construct));
+      md.section(this.visitConstruct(construct, headings.get(construct.id)));
     }
     return md;
   }
 
   public visitStructs(
     structs: StructSchema[],
+    headings: Map<string, TypeHeading> = this.headingsForTypes(structs),
   ): MarkdownDocument {
     if (structs.length === 0) {
       return MarkdownDocument.EMPTY;
@@ -198,13 +209,14 @@ export class MarkdownRenderer {
 
     const md = new MarkdownDocument({ header: { title: 'Structs' } });
     for (const struct of structs) {
-      md.section(this.visitStruct(struct));
+      md.section(this.visitStruct(struct, headings.get(struct.id)));
     }
     return md;
   }
 
   public visitClasses(
     classes: ClassSchema[],
+    headings: Map<string, TypeHeading> = this.headingsForTypes(classes),
   ): MarkdownDocument {
     if (classes.length === 0) {
       return MarkdownDocument.EMPTY;
@@ -212,13 +224,14 @@ export class MarkdownRenderer {
 
     const md = new MarkdownDocument({ header: { title: 'Classes' } });
     for (const klass of classes) {
-      md.section(this.visitClass(klass));
+      md.section(this.visitClass(klass, headings.get(klass.id)));
     }
     return md;
   }
 
   public visitInterfaces(
     ifaces: InterfaceSchema[],
+    headings: Map<string, TypeHeading> = this.headingsForTypes(ifaces),
   ): MarkdownDocument {
     if (ifaces.length === 0) {
       return MarkdownDocument.EMPTY;
@@ -226,13 +239,14 @@ export class MarkdownRenderer {
 
     const md = new MarkdownDocument({ header: { title: 'Protocols' } });
     for (const iface of ifaces) {
-      md.section(this.visitInterface(iface));
+      md.section(this.visitInterface(iface, headings.get(iface.id)));
     }
     return md;
   }
 
   public visitEnums(
     enums: EnumSchema[],
+    headings: Map<string, TypeHeading> = this.headingsForTypes(enums),
   ): MarkdownDocument {
     if (enums.length === 0) {
       return MarkdownDocument.EMPTY;
@@ -240,19 +254,21 @@ export class MarkdownRenderer {
 
     const md = new MarkdownDocument({ header: { title: 'Enums' } });
     for (const enu of enums) {
-      md.section(this.visitEnum(enu));
+      md.section(this.visitEnum(enu, headings.get(enu.id)));
     }
     return md;
   }
 
   public visitConstruct(
     construct: ConstructSchema,
+    heading?: TypeHeading,
   ): MarkdownDocument {
-    return this.visitClass(construct);
+    return this.visitClass(construct, heading);
   }
 
   public visitStruct(
     struct: StructSchema,
+    heading?: TypeHeading,
   ): MarkdownDocument {
     const md = new MarkdownDocument({
       id: this.anchorFormatter({
@@ -261,7 +277,8 @@ export class MarkdownRenderer {
         fqn: struct.fqn,
         ...this.metadata,
       }),
-      header: { title: struct.displayName },
+      name: heading?.name,
+      header: { title: heading?.title ?? struct.displayName },
     });
 
     if (struct.docs) {
@@ -289,6 +306,7 @@ export class MarkdownRenderer {
 
   public visitClass(
     klass: ClassSchema,
+    heading?: TypeHeading,
   ): MarkdownDocument {
     const md = new MarkdownDocument({
       id: this.anchorFormatter({
@@ -297,7 +315,8 @@ export class MarkdownRenderer {
         fqn: klass.fqn,
         ...this.metadata,
       }),
-      header: { title: klass.displayName },
+      name: heading?.name,
+      header: { title: heading?.title ?? klass.displayName },
     });
 
     if (klass.interfaces.length > 0) {
@@ -326,6 +345,7 @@ export class MarkdownRenderer {
 
   public visitInterface(
     iface: InterfaceSchema,
+    heading?: TypeHeading,
   ): MarkdownDocument {
     const md = new MarkdownDocument({
       id: this.anchorFormatter({
@@ -334,7 +354,8 @@ export class MarkdownRenderer {
         fqn: iface.fqn,
         ...this.metadata,
       }),
-      header: { title: iface.displayName },
+      name: heading?.name,
+      header: { title: heading?.title ?? iface.displayName },
     });
 
     if (iface.interfaces.length > 0) {
@@ -366,6 +387,7 @@ export class MarkdownRenderer {
 
   public visitEnum(
     enu: EnumSchema,
+    heading?: TypeHeading,
   ): MarkdownDocument {
     const md = new MarkdownDocument({
       id: this.anchorFormatter({
@@ -374,7 +396,8 @@ export class MarkdownRenderer {
         fqn: enu.fqn,
         ...this.metadata,
       }),
-      header: { title: enu.displayName },
+      name: heading?.name,
+      header: { title: heading?.title ?? enu.displayName },
     });
 
     if (enu.docs) {
@@ -758,6 +781,57 @@ export class MarkdownRenderer {
 
     return tableRows;
   }
+
+  /**
+   * Qualify heading labels when multiple types on the same page share a display
+   * name. Unique types keep their original title/`name` so existing anchors stay
+   * intact; colliding types get a unique `name` plus submodule context in the title.
+   */
+  private headingsForTypes(types: NamedType[]): Map<string, TypeHeading> {
+    const counts = new Map<string, number>();
+    for (const type of types) {
+      counts.set(type.displayName, (counts.get(type.displayName) ?? 0) + 1);
+    }
+
+    const headings = new Map<string, TypeHeading>();
+    for (const type of types) {
+      if ((counts.get(type.displayName) ?? 0) <= 1) {
+        continue;
+      }
+      const submodule = this.submoduleFromTypeId(type.id);
+      if (!submodule) {
+        continue;
+      }
+      headings.set(type.id, {
+        title: `${type.displayName} (${submodule})`,
+        name: `${submodule}.${type.displayName}`,
+      });
+    }
+    return headings;
+  }
+
+  private submoduleFromTypeId(id: string): string | undefined {
+    const prefix = `${this.metadata.packageName}.`;
+    if (!id.startsWith(prefix)) {
+      return undefined;
+    }
+    const rest = id.slice(prefix.length);
+    const lastDot = rest.lastIndexOf('.');
+    if (lastDot <= 0) {
+      return undefined;
+    }
+    return rest.slice(0, lastDot);
+  }
+}
+
+interface NamedType {
+  readonly id: string;
+  readonly displayName: string;
+}
+
+interface TypeHeading {
+  readonly title: string;
+  readonly name: string;
 }
 
 interface SimpleTableItem {
