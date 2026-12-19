@@ -1162,7 +1162,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jsii/check-node@npm:1.143.0, @jsii/check-node@npm:^1.143.0":
+"@jsii/check-node@npm:1.143.0":
   version: 1.143.0
   resolution: "@jsii/check-node@npm:1.143.0"
   dependencies:
@@ -1172,7 +1172,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jsii/check-node@npm:1.500.0":
+"@jsii/check-node@npm:1.500.0, @jsii/check-node@npm:^1.144.0":
   version: 1.500.0
   resolution: "@jsii/check-node@npm:1.500.0"
   dependencies:
@@ -1182,14 +1182,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jsii/spec@npm:1.143.0, @jsii/spec@npm:^1.143.0":
+"@jsii/spec@npm:1.143.0":
   version: 1.143.0
   resolution: "@jsii/spec@npm:1.143.0"
   checksum: 10c0/ac3d402bb7c9da3ab096cf7cab842b10aff07f5fbecbd7d999ef77addae4f82ee038d3f302b719e336a6aca6fdb9526edc89bf778aa911591227534336af7dcf
   languageName: node
   linkType: hard
 
-"@jsii/spec@npm:1.500.0, @jsii/spec@npm:^1.500.0":
+"@jsii/spec@npm:1.500.0, @jsii/spec@npm:^1.144.0, @jsii/spec@npm:^1.500.0":
   version: 1.500.0
   resolution: "@jsii/spec@npm:1.500.0"
   checksum: 10c0/97d26ddd8659a8f490e958d2c6cec92b09a049b0face4532ae88448e21e4ef77cc8a47eadaae12bb4838d7ef876023aac04151e56ede76e7a88174e6abcdec85
@@ -5259,7 +5259,7 @@ __metadata:
     jest: "npm:^30"
     jest-junit: "npm:^17"
     jsii-reflect: "npm:^1.500.0"
-    jsii-rosetta: "npm:^1.85.0 || ~5.0.14 || ~5.1.2 || ~5.2.0 || ~5.3.0 || ~5.4.0 || ~5.5.0 || ~5.6.0 || ~5.7.0 || ~5.8.0 || ~5.9.1 || ~6.0.0 || ~7.1.0"
+    jsii-rosetta: "npm:^1.85.0 || ~5.0.14 || ~5.1.2 || ~5.2.0 || ~5.3.0 || ~5.4.0 || ~5.5.0 || ~5.6.0 || ~5.7.0 || ~5.8.0 || ~5.9.1 || ~6.0.0 || ~7.1.1"
     json-stream-stringify: "npm:^3.1.7"
     projen: "npm:^0.105.34"
     semver: "npm:^7.8.6"
@@ -5268,7 +5268,7 @@ __metadata:
     typescript: "npm:~6.0"
     yargs: "npm:^16.2.2"
   peerDependencies:
-    jsii-rosetta: ^1.85.0 || ~5.0.14 || ~5.1.2 || ~5.2.0 || ~5.3.0 || ~5.4.0 || ~5.5.0 || ~5.6.0 || ~5.7.0 || ~5.8.0 || ~5.9.1 || ~6.0.0 || ~7.1.0
+    jsii-rosetta: ^1.85.0 || ~5.0.14 || ~5.1.2 || ~5.2.0 || ~5.3.0 || ~5.4.0 || ~5.5.0 || ~5.6.0 || ~5.7.0 || ~5.8.0 || ~5.9.1 || ~6.0.0 || ~7.1.1
   bin:
     jsii-docgen: bin/jsii-docgen
   languageName: unknown
@@ -5291,18 +5291,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jsii-rosetta@npm:^1.85.0 || ~5.0.14 || ~5.1.2 || ~5.2.0 || ~5.3.0 || ~5.4.0 || ~5.5.0 || ~5.6.0 || ~5.7.0 || ~5.8.0 || ~5.9.1 || ~6.0.0 || ~7.1.0":
-  version: 7.1.0
-  resolution: "jsii-rosetta@npm:7.1.0"
+"jsii-rosetta@npm:^1.85.0 || ~5.0.14 || ~5.1.2 || ~5.2.0 || ~5.3.0 || ~5.4.0 || ~5.5.0 || ~5.6.0 || ~5.7.0 || ~5.8.0 || ~5.9.1 || ~6.0.0 || ~7.1.1":
+  version: 7.1.1
+  resolution: "jsii-rosetta@npm:7.1.1"
   dependencies:
-    "@jsii/check-node": "npm:^1.143.0"
-    "@jsii/spec": "npm:^1.143.0"
+    "@jsii/check-node": "npm:^1.144.0"
+    "@jsii/spec": "npm:^1.144.0"
     "@typescript/native": "npm:typescript@7.1.2"
     "@xmldom/xmldom": "npm:^0.9.12"
     chalk: "npm:^4"
     commonmark: "npm:^0.31.2"
     fast-glob: "npm:^3.3.3"
-    jsii: "npm:7.1.0"
+    jsii: "npm:7.1.1"
     semver: "npm:^7.8.6"
     semver-intersect: "npm:^1.5.0"
     stream-json: "npm:^3.9.0"
@@ -5310,13 +5310,13 @@ __metadata:
     yargs: "npm:^17.7.3"
   bin:
     jsii-rosetta: bin/jsii-rosetta
-  checksum: 10c0/dbf723f9d5de2feff6fd6b2e0c79b538f318e66030a463df20b911d5d6b5ab21cb825d27195e1d909af27d1f8a86b9d68823fa8aada9ebc98a5c4fe5445e8516
+  checksum: 10c0/b990a4e22d5db02fe48aea0d220cfaf2535fa33d489b6d43e0b40eec8d25178b6bddcd5d47514f1ef44e0c87ee244bd60310a656776685162c61b9c936ccbd1e
   languageName: node
   linkType: hard
 
-"jsii@npm:7.1.0":
-  version: 7.1.0
-  resolution: "jsii@npm:7.1.0"
+"jsii@npm:7.1.1":
+  version: 7.1.1
+  resolution: "jsii@npm:7.1.1"
   dependencies:
     "@jsii/check-node": "npm:1.143.0"
     "@jsii/spec": "npm:1.143.0"
@@ -5332,7 +5332,7 @@ __metadata:
     yargs: "npm:^17.7.3"
   bin:
     jsii: bin/jsii
-  checksum: 10c0/c6bcd780329a85b991c2229e6e809d52f925f0131d6289098a142483f34cfcb1424c0c054e70867c0d54dcf94355dea42f336f7348ea101e8cacea1988fd2331
+  checksum: 10c0/c20cd9212288931ec2a15f351d647e233d7bd79136b9097da7e739fb48a92a05732784e24450c694a35878ffbc19271ce7da9fcb87a412ecae06734205bb4fee
   languageName: node
   linkType: hard
 

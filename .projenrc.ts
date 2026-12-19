@@ -99,7 +99,7 @@ new RosettaPeerDependency(project, {
     [RosettaVersionLines.V5_8]: '~5.8.0',
     [RosettaVersionLines.V5_9]: '~5.9.1',
     [RosettaVersionLines.V6_0]: '~6.0.0',
-    [RosettaVersionLines.V7_1]: '~7.1.0',
+    [RosettaVersionLines.V7_1]: '~7.1.1',
   },
 });
 
