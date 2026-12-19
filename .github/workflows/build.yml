@@ -26,7 +26,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7.2.0
         with:
-          node-version: 22.13.0
+          node-version: 24.x
           package-manager-cache: false
       - name: Install dependencies
         run: yarn install --no-immutable
@@ -80,7 +80,7 @@ jobs:
         id: setup_node_js
         uses: actions/setup-node@v6
         with:
-          node-version: 22.13.0
+          node-version: 24.x
           package-manager-cache: false
       - name: Windows performance improvements
         id: windows_performance_improvements
@@ -105,7 +105,7 @@ jobs:
     strategy:
       matrix:
         include:
-          - rosetta: 6.0.0
+          - rosetta: 7.1.1
             os: windows-latest
         rosetta:
           - 1.85.0
@@ -120,6 +120,7 @@ jobs:
           - 5.8.0
           - 5.9.1
           - 6.0.0
+          - 7.1.1
         os:
           - ubuntu-latest
   rosetta-compat:

@@ -39,7 +39,7 @@
     "organization": false
   },
   "devDependencies": {
-    "jsii": "^6.0.24"
+    "jsii": "^7.1.0"
   },
   "license": "Apache-2.0",
   "version": "0.0.0"

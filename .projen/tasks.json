@@ -437,7 +437,7 @@
             "--peer",
             "--no-deprecated",
             "--dep=dev",
-            "--filter=@types/fs-extra,@types/jest,@types/semver,eslint-import-resolver-typescript,eslint-plugin-import,jest,ts-jest,ts-node"
+            "--filter=@types/fs-extra,@types/semver,eslint-import-resolver-typescript,eslint-plugin-import,ts-node"
           ]
         },
         {
@@ -460,8 +460,8 @@
             "eslint-import-resolver-typescript",
             "eslint-plugin-import",
             "eslint",
-            "jest",
             "jest-junit",
+            "jest",
             "jsii-rosetta",
             "ts-jest",
             "ts-node",

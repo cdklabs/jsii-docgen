@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`markdown of a struct with a re-declared property 1`] = `
 "### ChildOptions <a name="ChildOptions" id="lib-with-doc-overrides.ChildOptions"></a>
