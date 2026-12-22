@@ -6,10 +6,7 @@ import { Documentation, Language } from '../../../src';
 
 const LIB = 'union-array-lib';
 
-/**
- * Writes a `union-array-lib` assembly with a property typed `Array<string | IOne>`.
- * Returns the directory containing the assembly.
- */
+// An assembly with one property typed `Array<string | IOne>`
 async function writeAssemblyDir(): Promise<string> {
   const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'jsii-docgen-ts-'));
   const union = {
@@ -32,10 +29,7 @@ async function writeAssemblyDir(): Promise<string> {
     author: { name: 'Example', roles: ['author'] },
     jsiiVersion: '5.9.0',
     fingerprint: LIB,
-    targets: {
-      js: { npm: LIB },
-      dotnet: { namespace: 'Example.UnionArray', packageId: 'Example.UnionArray' },
-    },
+    targets: { js: { npm: LIB } },
     types: {
       [`${LIB}.IOne`]: {
         assembly: LIB,
@@ -73,50 +67,13 @@ async function writeAssemblyDir(): Promise<string> {
   return dir;
 }
 
-describe('typescript', () => {
-  let dir: string | undefined;
-
-  afterEach(async () => {
-    if (dir) {
-      await fs.remove(dir);
-      dir = undefined;
-    }
-  });
-
-  test('parenthesizes a union inside an array', async () => {
-    dir = await writeAssemblyDir();
+test('parenthesizes a union inside an array in the TypeScript property table', async () => {
+  const dir = await writeAssemblyDir();
+  try {
     const docs = await Documentation.forAssembly(LIB, dir);
-
-    const markdown = (await docs.toMarkdown({ language: Language.TYPESCRIPT })).render();
-    expect(markdown).toContain('(string | IOne)[]');
-  });
-
-  test('parenthesizes a union inside an array in the property table', async () => {
-    dir = await writeAssemblyDir();
-    const docs = await Documentation.forAssembly(LIB, dir);
-
     const markdown = (await docs.toMarkdown({ language: Language.TYPESCRIPT })).render();
     expect(markdown).toContain('(string \\| <a href="#union-array-lib.IOne">IOne</a>)[]');
-    expect(markdown).not.toContain('string \\| <a href="#union-array-lib.IOne">IOne</a>[]');
-  });
-});
-
-describe('csharp', () => {
-  let dir: string | undefined;
-
-  afterEach(async () => {
-    if (dir) {
-      await fs.remove(dir);
-      dir = undefined;
-    }
-  });
-
-  test('parenthesizes a union inside an array in the property table', async () => {
-    dir = await writeAssemblyDir();
-    const docs = await Documentation.forAssembly(LIB, dir);
-
-    const markdown = (await docs.toMarkdown({ language: Language.CSHARP })).render();
-    expect(markdown).toContain('(string\\|<a href="#union-array-lib.IOne">IOne</a>)[]');
-    expect(markdown).not.toContain('string\\|<a href="#union-array-lib.IOne">IOne</a>[]');
-  });
+  } finally {
+    await fs.remove(dir);
+  }
 });

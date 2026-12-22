@@ -568,9 +568,8 @@ export class TranspiledTypeReference {
 
     if (this.arrayOfType) {
       const inner = this.arrayOfType.toJson();
-      // Let the transpiler decide whether the element needs wrapping (e.g. `(%|%)[]`
-      // for unions), then collapse the element pattern back to a single `%` so
-      // the nested `types` still fill exactly one slot.
+      // listOf() decides whether the element needs parentheses; the nested
+      // pattern then goes back to one `%`, since `types` fills a single slot.
       return {
         formattingPattern: this.transpile.listOf(inner.formattingPattern).replace(inner.formattingPattern, '%'),
         types: [inner],
