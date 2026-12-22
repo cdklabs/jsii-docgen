@@ -567,9 +567,12 @@ export class TranspiledTypeReference {
     }
 
     if (this.arrayOfType) {
+      const inner = this.arrayOfType.toJson();
+      // listOf() decides whether the element needs parentheses; the nested
+      // pattern then goes back to one `%`, since `types` fills a single slot.
       return {
-        formattingPattern: this.transpile.listOf('%'),
-        types: [this.arrayOfType.toJson()],
+        formattingPattern: this.transpile.listOf(inner.formattingPattern).replace(inner.formattingPattern, '%'),
+        types: [inner],
       };
     }
     if (this.mapOfType) {
