@@ -4040,7 +4040,7 @@ new ReplicationConfigurationProperty {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationConfigurationProperty.property.rules">Rules</a></code> | <code>Amazon.CDK.IResolvable\\|Amazon.CDK.IResolvable\\|<a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>[]</code> | \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`. |
+| <code><a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationConfigurationProperty.property.rules">Rules</a></code> | <code>Amazon.CDK.IResolvable\\|(Amazon.CDK.IResolvable\\|<a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>)[]</code> | \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`. |
 
 ---
 
@@ -4050,7 +4050,7 @@ new ReplicationConfigurationProperty {
 public IResolvable|(IResolvable|ReplicationRuleProperty)[] Rules { get; set; }
 \`\`\`
 
-- *Type:* Amazon.CDK.IResolvable|Amazon.CDK.IResolvable|<a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>[]
+- *Type:* Amazon.CDK.IResolvable|(Amazon.CDK.IResolvable|<a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>)[]
 
 \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`.
 
@@ -4128,7 +4128,7 @@ new ReplicationRuleProperty {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty.property.destinations">Destinations</a></code> | <code>Amazon.CDK.IResolvable\\|Amazon.CDK.IResolvable\\|<a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>[]</code> | \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`. |
+| <code><a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty.property.destinations">Destinations</a></code> | <code>Amazon.CDK.IResolvable\\|(Amazon.CDK.IResolvable\\|<a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>)[]</code> | \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`. |
 
 ---
 
@@ -4138,7 +4138,7 @@ new ReplicationRuleProperty {
 public IResolvable|(IResolvable|ReplicationDestinationProperty)[] Destinations { get; set; }
 \`\`\`
 
-- *Type:* Amazon.CDK.IResolvable|Amazon.CDK.IResolvable|<a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>[]
+- *Type:* Amazon.CDK.IResolvable|(Amazon.CDK.IResolvable|<a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>)[]
 
 \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`.
 
@@ -8794,7 +8794,7 @@ new ReplicationConfigurationProperty {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationConfigurationProperty.property.rules">Rules</a></code> | <code>Amazon.CDK.IResolvable\\|Amazon.CDK.IResolvable\\|<a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>[]</code> | \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`. |
+| <code><a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationConfigurationProperty.property.rules">Rules</a></code> | <code>Amazon.CDK.IResolvable\\|(Amazon.CDK.IResolvable\\|<a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>)[]</code> | \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`. |
 
 ---
 
@@ -8804,7 +8804,7 @@ new ReplicationConfigurationProperty {
 public IResolvable|(IResolvable|ReplicationRuleProperty)[] Rules { get; set; }
 \`\`\`
 
-- *Type:* Amazon.CDK.IResolvable|Amazon.CDK.IResolvable|<a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>[]
+- *Type:* Amazon.CDK.IResolvable|(Amazon.CDK.IResolvable|<a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>)[]
 
 \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`.
 
@@ -8882,7 +8882,7 @@ new ReplicationRuleProperty {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty.property.destinations">Destinations</a></code> | <code>Amazon.CDK.IResolvable\\|Amazon.CDK.IResolvable\\|<a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>[]</code> | \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`. |
+| <code><a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty.property.destinations">Destinations</a></code> | <code>Amazon.CDK.IResolvable\\|(Amazon.CDK.IResolvable\\|<a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>)[]</code> | \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`. |
 
 ---
 
@@ -8892,7 +8892,7 @@ new ReplicationRuleProperty {
 public IResolvable|(IResolvable|ReplicationDestinationProperty)[] Destinations { get; set; }
 \`\`\`
 
-- *Type:* Amazon.CDK.IResolvable|Amazon.CDK.IResolvable|<a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>[]
+- *Type:* Amazon.CDK.IResolvable|(Amazon.CDK.IResolvable|<a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>)[]
 
 \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`.
 
@@ -144500,7 +144500,7 @@ const replicationConfigurationProperty: ReplicationConfigurationProperty = { ...
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationConfigurationProperty.property.rules">rules</a></code> | <code>@aws-cdk/core.IResolvable \\| @aws-cdk/core.IResolvable \\| <a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>[]</code> | \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`. |
+| <code><a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationConfigurationProperty.property.rules">rules</a></code> | <code>@aws-cdk/core.IResolvable \\| (@aws-cdk/core.IResolvable \\| <a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>)[]</code> | \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`. |
 
 ---
 
@@ -144510,7 +144510,7 @@ const replicationConfigurationProperty: ReplicationConfigurationProperty = { ...
 public readonly rules: IResolvable | (IResolvable | ReplicationRuleProperty)[];
 \`\`\`
 
-- *Type:* @aws-cdk/core.IResolvable | @aws-cdk/core.IResolvable | <a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>[]
+- *Type:* @aws-cdk/core.IResolvable | (@aws-cdk/core.IResolvable | <a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>)[]
 
 \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`.
 
@@ -144583,7 +144583,7 @@ const replicationRuleProperty: ReplicationRuleProperty = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty.property.destinations">destinations</a></code> | <code>@aws-cdk/core.IResolvable \\| @aws-cdk/core.IResolvable \\| <a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>[]</code> | \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`. |
+| <code><a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty.property.destinations">destinations</a></code> | <code>@aws-cdk/core.IResolvable \\| (@aws-cdk/core.IResolvable \\| <a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>)[]</code> | \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`. |
 
 ---
 
@@ -144593,7 +144593,7 @@ const replicationRuleProperty: ReplicationRuleProperty = { ... }
 public readonly destinations: IResolvable | (IResolvable | ReplicationDestinationProperty)[];
 \`\`\`
 
-- *Type:* @aws-cdk/core.IResolvable | @aws-cdk/core.IResolvable | <a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>[]
+- *Type:* @aws-cdk/core.IResolvable | (@aws-cdk/core.IResolvable | <a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>)[]
 
 \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`.
 
@@ -149208,7 +149208,7 @@ const replicationConfigurationProperty: ReplicationConfigurationProperty = { ...
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationConfigurationProperty.property.rules">rules</a></code> | <code>@aws-cdk/core.IResolvable \\| @aws-cdk/core.IResolvable \\| <a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>[]</code> | \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`. |
+| <code><a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationConfigurationProperty.property.rules">rules</a></code> | <code>@aws-cdk/core.IResolvable \\| (@aws-cdk/core.IResolvable \\| <a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>)[]</code> | \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`. |
 
 ---
 
@@ -149218,7 +149218,7 @@ const replicationConfigurationProperty: ReplicationConfigurationProperty = { ...
 public readonly rules: IResolvable | (IResolvable | ReplicationRuleProperty)[];
 \`\`\`
 
-- *Type:* @aws-cdk/core.IResolvable | @aws-cdk/core.IResolvable | <a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>[]
+- *Type:* @aws-cdk/core.IResolvable | (@aws-cdk/core.IResolvable | <a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>)[]
 
 \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`.
 
@@ -149291,7 +149291,7 @@ const replicationRuleProperty: ReplicationRuleProperty = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty.property.destinations">destinations</a></code> | <code>@aws-cdk/core.IResolvable \\| @aws-cdk/core.IResolvable \\| <a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>[]</code> | \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`. |
+| <code><a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty.property.destinations">destinations</a></code> | <code>@aws-cdk/core.IResolvable \\| (@aws-cdk/core.IResolvable \\| <a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>)[]</code> | \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`. |
 
 ---
 
@@ -149301,7 +149301,7 @@ const replicationRuleProperty: ReplicationRuleProperty = { ... }
 public readonly destinations: IResolvable | (IResolvable | ReplicationDestinationProperty)[];
 \`\`\`
 
-- *Type:* @aws-cdk/core.IResolvable | @aws-cdk/core.IResolvable | <a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>[]
+- *Type:* @aws-cdk/core.IResolvable | (@aws-cdk/core.IResolvable | <a href="#@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>)[]
 
 \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`.
 
@@ -151161,7 +151161,7 @@ Check whether the given construct is a CfnResource.
 | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.property.attrOpenIdConnectIssuerUrl">attrOpenIdConnectIssuerUrl</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.property.resourcesVpcConfig">resourcesVpcConfig</a></code> | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.ResourcesVpcConfigProperty">ResourcesVpcConfigProperty</a> \\| aws-cdk-lib.IResolvable</code> | \`AWS::EKS::Cluster.ResourcesVpcConfig\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.property.roleArn">roleArn</a></code> | <code>string</code> | \`AWS::EKS::Cluster.RoleArn\`. |
-| <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.property.encryptionConfig">encryptionConfig</a></code> | <code>aws-cdk-lib.IResolvable \\| <a href="#aws-cdk-lib.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a> \\| aws-cdk-lib.IResolvable[]</code> | \`AWS::EKS::Cluster.EncryptionConfig\`. |
+| <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.property.encryptionConfig">encryptionConfig</a></code> | <code>aws-cdk-lib.IResolvable \\| (<a href="#aws-cdk-lib.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a> \\| aws-cdk-lib.IResolvable)[]</code> | \`AWS::EKS::Cluster.EncryptionConfig\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.property.kubernetesNetworkConfig">kubernetesNetworkConfig</a></code> | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.KubernetesNetworkConfigProperty">KubernetesNetworkConfigProperty</a> \\| aws-cdk-lib.IResolvable</code> | \`AWS::EKS::Cluster.KubernetesNetworkConfig\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.property.name">name</a></code> | <code>string</code> | \`AWS::EKS::Cluster.Name\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.property.version">version</a></code> | <code>string</code> | \`AWS::EKS::Cluster.Version\`. |
@@ -151354,7 +151354,7 @@ public readonly roleArn: string;
 public readonly encryptionConfig: IResolvable | (EncryptionConfigProperty | IResolvable)[];
 \`\`\`
 
-- *Type:* aws-cdk-lib.IResolvable | <a href="#aws-cdk-lib.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a> | aws-cdk-lib.IResolvable[]
+- *Type:* aws-cdk-lib.IResolvable | (<a href="#aws-cdk-lib.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a> | aws-cdk-lib.IResolvable)[]
 
 \`AWS::EKS::Cluster.EncryptionConfig\`.
 
@@ -151842,7 +151842,7 @@ Check whether the given construct is a CfnResource.
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.property.tags">tags</a></code> | <code>aws-cdk-lib.TagManager</code> | \`AWS::EKS::FargateProfile.Tags\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.property.clusterName">clusterName</a></code> | <code>string</code> | \`AWS::EKS::FargateProfile.ClusterName\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.property.podExecutionRoleArn">podExecutionRoleArn</a></code> | <code>string</code> | \`AWS::EKS::FargateProfile.PodExecutionRoleArn\`. |
-| <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.property.selectors">selectors</a></code> | <code>aws-cdk-lib.IResolvable \\| <a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a> \\| aws-cdk-lib.IResolvable[]</code> | \`AWS::EKS::FargateProfile.Selectors\`. |
+| <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.property.selectors">selectors</a></code> | <code>aws-cdk-lib.IResolvable \\| (<a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a> \\| aws-cdk-lib.IResolvable)[]</code> | \`AWS::EKS::FargateProfile.Selectors\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.property.fargateProfileName">fargateProfileName</a></code> | <code>string</code> | \`AWS::EKS::FargateProfile.FargateProfileName\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.property.subnets">subnets</a></code> | <code>string[]</code> | \`AWS::EKS::FargateProfile.Subnets\`. |
 
@@ -151998,7 +151998,7 @@ public readonly podExecutionRoleArn: string;
 public readonly selectors: IResolvable | (SelectorProperty | IResolvable)[];
 \`\`\`
 
-- *Type:* aws-cdk-lib.IResolvable | <a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a> | aws-cdk-lib.IResolvable[]
+- *Type:* aws-cdk-lib.IResolvable | (<a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a> | aws-cdk-lib.IResolvable)[]
 
 \`AWS::EKS::FargateProfile.Selectors\`.
 
@@ -152486,7 +152486,7 @@ Check whether the given construct is a CfnResource.
 | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.property.releaseVersion">releaseVersion</a></code> | <code>string</code> | \`AWS::EKS::Nodegroup.ReleaseVersion\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.property.remoteAccess">remoteAccess</a></code> | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.RemoteAccessProperty">RemoteAccessProperty</a> \\| aws-cdk-lib.IResolvable</code> | \`AWS::EKS::Nodegroup.RemoteAccess\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.property.scalingConfig">scalingConfig</a></code> | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.ScalingConfigProperty">ScalingConfigProperty</a> \\| aws-cdk-lib.IResolvable</code> | \`AWS::EKS::Nodegroup.ScalingConfig\`. |
-| <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.property.taints">taints</a></code> | <code>aws-cdk-lib.IResolvable \\| <a href="#aws-cdk-lib.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a> \\| aws-cdk-lib.IResolvable[]</code> | \`AWS::EKS::Nodegroup.Taints\`. |
+| <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.property.taints">taints</a></code> | <code>aws-cdk-lib.IResolvable \\| (<a href="#aws-cdk-lib.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a> \\| aws-cdk-lib.IResolvable)[]</code> | \`AWS::EKS::Nodegroup.Taints\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.property.version">version</a></code> | <code>string</code> | \`AWS::EKS::Nodegroup.Version\`. |
 
 ---
@@ -152829,7 +152829,7 @@ public readonly scalingConfig: ScalingConfigProperty | IResolvable;
 public readonly taints: IResolvable | (TaintProperty | IResolvable)[];
 \`\`\`
 
-- *Type:* aws-cdk-lib.IResolvable | <a href="#aws-cdk-lib.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a> | aws-cdk-lib.IResolvable[]
+- *Type:* aws-cdk-lib.IResolvable | (<a href="#aws-cdk-lib.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a> | aws-cdk-lib.IResolvable)[]
 
 \`AWS::EKS::Nodegroup.Taints\`.
 
@@ -156791,7 +156791,7 @@ const cfnClusterProps: aws_eks.CfnClusterProps = { ... }
 | --- | --- | --- |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnClusterProps.property.resourcesVpcConfig">resourcesVpcConfig</a></code> | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.ResourcesVpcConfigProperty">ResourcesVpcConfigProperty</a> \\| aws-cdk-lib.IResolvable</code> | \`AWS::EKS::Cluster.ResourcesVpcConfig\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnClusterProps.property.roleArn">roleArn</a></code> | <code>string</code> | \`AWS::EKS::Cluster.RoleArn\`. |
-| <code><a href="#aws-cdk-lib.aws_eks.CfnClusterProps.property.encryptionConfig">encryptionConfig</a></code> | <code>aws-cdk-lib.IResolvable \\| <a href="#aws-cdk-lib.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a> \\| aws-cdk-lib.IResolvable[]</code> | \`AWS::EKS::Cluster.EncryptionConfig\`. |
+| <code><a href="#aws-cdk-lib.aws_eks.CfnClusterProps.property.encryptionConfig">encryptionConfig</a></code> | <code>aws-cdk-lib.IResolvable \\| (<a href="#aws-cdk-lib.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a> \\| aws-cdk-lib.IResolvable)[]</code> | \`AWS::EKS::Cluster.EncryptionConfig\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnClusterProps.property.kubernetesNetworkConfig">kubernetesNetworkConfig</a></code> | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.KubernetesNetworkConfigProperty">KubernetesNetworkConfigProperty</a> \\| aws-cdk-lib.IResolvable</code> | \`AWS::EKS::Cluster.KubernetesNetworkConfig\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnClusterProps.property.name">name</a></code> | <code>string</code> | \`AWS::EKS::Cluster.Name\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnClusterProps.property.version">version</a></code> | <code>string</code> | \`AWS::EKS::Cluster.Version\`. |
@@ -156832,7 +156832,7 @@ public readonly roleArn: string;
 public readonly encryptionConfig: IResolvable | (EncryptionConfigProperty | IResolvable)[];
 \`\`\`
 
-- *Type:* aws-cdk-lib.IResolvable | <a href="#aws-cdk-lib.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a> | aws-cdk-lib.IResolvable[]
+- *Type:* aws-cdk-lib.IResolvable | (<a href="#aws-cdk-lib.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a> | aws-cdk-lib.IResolvable)[]
 
 \`AWS::EKS::Cluster.EncryptionConfig\`.
 
@@ -156902,7 +156902,7 @@ const cfnFargateProfileProps: aws_eks.CfnFargateProfileProps = { ... }
 | --- | --- | --- |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfileProps.property.clusterName">clusterName</a></code> | <code>string</code> | \`AWS::EKS::FargateProfile.ClusterName\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfileProps.property.podExecutionRoleArn">podExecutionRoleArn</a></code> | <code>string</code> | \`AWS::EKS::FargateProfile.PodExecutionRoleArn\`. |
-| <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfileProps.property.selectors">selectors</a></code> | <code>aws-cdk-lib.IResolvable \\| <a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a> \\| aws-cdk-lib.IResolvable[]</code> | \`AWS::EKS::FargateProfile.Selectors\`. |
+| <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfileProps.property.selectors">selectors</a></code> | <code>aws-cdk-lib.IResolvable \\| (<a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a> \\| aws-cdk-lib.IResolvable)[]</code> | \`AWS::EKS::FargateProfile.Selectors\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfileProps.property.fargateProfileName">fargateProfileName</a></code> | <code>string</code> | \`AWS::EKS::FargateProfile.FargateProfileName\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfileProps.property.subnets">subnets</a></code> | <code>string[]</code> | \`AWS::EKS::FargateProfile.Subnets\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfileProps.property.tags">tags</a></code> | <code>aws-cdk-lib.CfnTag[]</code> | \`AWS::EKS::FargateProfile.Tags\`. |
@@ -156943,7 +156943,7 @@ public readonly podExecutionRoleArn: string;
 public readonly selectors: IResolvable | (SelectorProperty | IResolvable)[];
 \`\`\`
 
-- *Type:* aws-cdk-lib.IResolvable | <a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a> | aws-cdk-lib.IResolvable[]
+- *Type:* aws-cdk-lib.IResolvable | (<a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a> | aws-cdk-lib.IResolvable)[]
 
 \`AWS::EKS::FargateProfile.Selectors\`.
 
@@ -157026,7 +157026,7 @@ const cfnNodegroupProps: aws_eks.CfnNodegroupProps = { ... }
 | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroupProps.property.remoteAccess">remoteAccess</a></code> | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.RemoteAccessProperty">RemoteAccessProperty</a> \\| aws-cdk-lib.IResolvable</code> | \`AWS::EKS::Nodegroup.RemoteAccess\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroupProps.property.scalingConfig">scalingConfig</a></code> | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.ScalingConfigProperty">ScalingConfigProperty</a> \\| aws-cdk-lib.IResolvable</code> | \`AWS::EKS::Nodegroup.ScalingConfig\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroupProps.property.tags">tags</a></code> | <code>any</code> | \`AWS::EKS::Nodegroup.Tags\`. |
-| <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroupProps.property.taints">taints</a></code> | <code>aws-cdk-lib.IResolvable \\| <a href="#aws-cdk-lib.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a> \\| aws-cdk-lib.IResolvable[]</code> | \`AWS::EKS::Nodegroup.Taints\`. |
+| <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroupProps.property.taints">taints</a></code> | <code>aws-cdk-lib.IResolvable \\| (<a href="#aws-cdk-lib.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a> \\| aws-cdk-lib.IResolvable)[]</code> | \`AWS::EKS::Nodegroup.Taints\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroupProps.property.version">version</a></code> | <code>string</code> | \`AWS::EKS::Nodegroup.Version\`. |
 
 ---
@@ -157247,7 +157247,7 @@ public readonly tags: any;
 public readonly taints: IResolvable | (TaintProperty | IResolvable)[];
 \`\`\`
 
-- *Type:* aws-cdk-lib.IResolvable | <a href="#aws-cdk-lib.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a> | aws-cdk-lib.IResolvable[]
+- *Type:* aws-cdk-lib.IResolvable | (<a href="#aws-cdk-lib.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a> | aws-cdk-lib.IResolvable)[]
 
 \`AWS::EKS::Nodegroup.Taints\`.
 
@@ -160870,7 +160870,7 @@ const selectorProperty: aws_eks.CfnFargateProfile.SelectorProperty = { ... }
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty.property.namespace">namespace</a></code> | <code>string</code> | \`CfnFargateProfile.SelectorProperty.Namespace\`. |
-| <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty.property.labels">labels</a></code> | <code>aws-cdk-lib.IResolvable \\| <a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.LabelProperty">LabelProperty</a> \\| aws-cdk-lib.IResolvable[]</code> | \`CfnFargateProfile.SelectorProperty.Labels\`. |
+| <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty.property.labels">labels</a></code> | <code>aws-cdk-lib.IResolvable \\| (<a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.LabelProperty">LabelProperty</a> \\| aws-cdk-lib.IResolvable)[]</code> | \`CfnFargateProfile.SelectorProperty.Labels\`. |
 
 ---
 
@@ -160894,7 +160894,7 @@ public readonly namespace: string;
 public readonly labels: IResolvable | (LabelProperty | IResolvable)[];
 \`\`\`
 
-- *Type:* aws-cdk-lib.IResolvable | <a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.LabelProperty">LabelProperty</a> | aws-cdk-lib.IResolvable[]
+- *Type:* aws-cdk-lib.IResolvable | (<a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.LabelProperty">LabelProperty</a> | aws-cdk-lib.IResolvable)[]
 
 \`CfnFargateProfile.SelectorProperty.Labels\`.
 

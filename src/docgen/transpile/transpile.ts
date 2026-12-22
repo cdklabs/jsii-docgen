@@ -567,9 +567,13 @@ export class TranspiledTypeReference {
     }
 
     if (this.arrayOfType) {
+      const inner = this.arrayOfType.toJson();
+      // Let the transpiler decide whether the element needs wrapping (e.g. `(%|%)[]`
+      // for unions), then collapse the element pattern back to a single `%` so
+      // the nested `types` still fill exactly one slot.
       return {
-        formattingPattern: this.transpile.listOf('%'),
-        types: [this.arrayOfType.toJson()],
+        formattingPattern: this.transpile.listOf(inner.formattingPattern).replace(inner.formattingPattern, '%'),
+        types: [inner],
       };
     }
     if (this.mapOfType) {
