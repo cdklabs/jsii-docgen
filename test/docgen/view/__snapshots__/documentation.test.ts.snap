@@ -10770,7 +10770,7 @@ Check whether the given construct is a CfnResource.
 | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.property.attrOpenIdConnectIssuerUrl">AttrOpenIdConnectIssuerUrl</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.property.resourcesVpcConfig">ResourcesVpcConfig</a></code> | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.ResourcesVpcConfigProperty">ResourcesVpcConfigProperty</a>\\|Amazon.CDK.IResolvable</code> | \`AWS::EKS::Cluster.ResourcesVpcConfig\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.property.roleArn">RoleArn</a></code> | <code>string</code> | \`AWS::EKS::Cluster.RoleArn\`. |
-| <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.property.encryptionConfig">EncryptionConfig</a></code> | <code>Amazon.CDK.IResolvable\\|<a href="#aws-cdk-lib.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a>\\|Amazon.CDK.IResolvable[]</code> | \`AWS::EKS::Cluster.EncryptionConfig\`. |
+| <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.property.encryptionConfig">EncryptionConfig</a></code> | <code>Amazon.CDK.IResolvable\\|(<a href="#aws-cdk-lib.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a>\\|Amazon.CDK.IResolvable)[]</code> | \`AWS::EKS::Cluster.EncryptionConfig\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.property.kubernetesNetworkConfig">KubernetesNetworkConfig</a></code> | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.KubernetesNetworkConfigProperty">KubernetesNetworkConfigProperty</a>\\|Amazon.CDK.IResolvable</code> | \`AWS::EKS::Cluster.KubernetesNetworkConfig\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.property.name">Name</a></code> | <code>string</code> | \`AWS::EKS::Cluster.Name\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.property.version">Version</a></code> | <code>string</code> | \`AWS::EKS::Cluster.Version\`. |
@@ -10963,7 +10963,7 @@ public string RoleArn { get; }
 public IResolvable|(EncryptionConfigProperty|IResolvable)[] EncryptionConfig { get; }
 \`\`\`
 
-- *Type:* Amazon.CDK.IResolvable|<a href="#aws-cdk-lib.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a>|Amazon.CDK.IResolvable[]
+- *Type:* Amazon.CDK.IResolvable|(<a href="#aws-cdk-lib.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a>|Amazon.CDK.IResolvable)[]
 
 \`AWS::EKS::Cluster.EncryptionConfig\`.
 
@@ -11455,7 +11455,7 @@ Check whether the given construct is a CfnResource.
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.property.tags">Tags</a></code> | <code>Amazon.CDK.TagManager</code> | \`AWS::EKS::FargateProfile.Tags\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.property.clusterName">ClusterName</a></code> | <code>string</code> | \`AWS::EKS::FargateProfile.ClusterName\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.property.podExecutionRoleArn">PodExecutionRoleArn</a></code> | <code>string</code> | \`AWS::EKS::FargateProfile.PodExecutionRoleArn\`. |
-| <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.property.selectors">Selectors</a></code> | <code>Amazon.CDK.IResolvable\\|<a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a>\\|Amazon.CDK.IResolvable[]</code> | \`AWS::EKS::FargateProfile.Selectors\`. |
+| <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.property.selectors">Selectors</a></code> | <code>Amazon.CDK.IResolvable\\|(<a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a>\\|Amazon.CDK.IResolvable)[]</code> | \`AWS::EKS::FargateProfile.Selectors\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.property.fargateProfileName">FargateProfileName</a></code> | <code>string</code> | \`AWS::EKS::FargateProfile.FargateProfileName\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.property.subnets">Subnets</a></code> | <code>string[]</code> | \`AWS::EKS::FargateProfile.Subnets\`. |
 
@@ -11611,7 +11611,7 @@ public string PodExecutionRoleArn { get; }
 public IResolvable|(SelectorProperty|IResolvable)[] Selectors { get; }
 \`\`\`
 
-- *Type:* Amazon.CDK.IResolvable|<a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a>|Amazon.CDK.IResolvable[]
+- *Type:* Amazon.CDK.IResolvable|(<a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a>|Amazon.CDK.IResolvable)[]
 
 \`AWS::EKS::FargateProfile.Selectors\`.
 
@@ -12103,7 +12103,7 @@ Check whether the given construct is a CfnResource.
 | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.property.releaseVersion">ReleaseVersion</a></code> | <code>string</code> | \`AWS::EKS::Nodegroup.ReleaseVersion\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.property.remoteAccess">RemoteAccess</a></code> | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.RemoteAccessProperty">RemoteAccessProperty</a>\\|Amazon.CDK.IResolvable</code> | \`AWS::EKS::Nodegroup.RemoteAccess\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.property.scalingConfig">ScalingConfig</a></code> | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.ScalingConfigProperty">ScalingConfigProperty</a>\\|Amazon.CDK.IResolvable</code> | \`AWS::EKS::Nodegroup.ScalingConfig\`. |
-| <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.property.taints">Taints</a></code> | <code>Amazon.CDK.IResolvable\\|<a href="#aws-cdk-lib.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a>\\|Amazon.CDK.IResolvable[]</code> | \`AWS::EKS::Nodegroup.Taints\`. |
+| <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.property.taints">Taints</a></code> | <code>Amazon.CDK.IResolvable\\|(<a href="#aws-cdk-lib.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a>\\|Amazon.CDK.IResolvable)[]</code> | \`AWS::EKS::Nodegroup.Taints\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.property.version">Version</a></code> | <code>string</code> | \`AWS::EKS::Nodegroup.Version\`. |
 
 ---
@@ -12446,7 +12446,7 @@ public ScalingConfigProperty|IResolvable ScalingConfig { get; }
 public IResolvable|(TaintProperty|IResolvable)[] Taints { get; }
 \`\`\`
 
-- *Type:* Amazon.CDK.IResolvable|<a href="#aws-cdk-lib.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a>|Amazon.CDK.IResolvable[]
+- *Type:* Amazon.CDK.IResolvable|(<a href="#aws-cdk-lib.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a>|Amazon.CDK.IResolvable)[]
 
 \`AWS::EKS::Nodegroup.Taints\`.
 
@@ -16473,7 +16473,7 @@ new CfnClusterProps {
 | --- | --- | --- |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnClusterProps.property.resourcesVpcConfig">ResourcesVpcConfig</a></code> | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.ResourcesVpcConfigProperty">ResourcesVpcConfigProperty</a>\\|Amazon.CDK.IResolvable</code> | \`AWS::EKS::Cluster.ResourcesVpcConfig\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnClusterProps.property.roleArn">RoleArn</a></code> | <code>string</code> | \`AWS::EKS::Cluster.RoleArn\`. |
-| <code><a href="#aws-cdk-lib.aws_eks.CfnClusterProps.property.encryptionConfig">EncryptionConfig</a></code> | <code>Amazon.CDK.IResolvable\\|<a href="#aws-cdk-lib.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a>\\|Amazon.CDK.IResolvable[]</code> | \`AWS::EKS::Cluster.EncryptionConfig\`. |
+| <code><a href="#aws-cdk-lib.aws_eks.CfnClusterProps.property.encryptionConfig">EncryptionConfig</a></code> | <code>Amazon.CDK.IResolvable\\|(<a href="#aws-cdk-lib.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a>\\|Amazon.CDK.IResolvable)[]</code> | \`AWS::EKS::Cluster.EncryptionConfig\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnClusterProps.property.kubernetesNetworkConfig">KubernetesNetworkConfig</a></code> | <code><a href="#aws-cdk-lib.aws_eks.CfnCluster.KubernetesNetworkConfigProperty">KubernetesNetworkConfigProperty</a>\\|Amazon.CDK.IResolvable</code> | \`AWS::EKS::Cluster.KubernetesNetworkConfig\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnClusterProps.property.name">Name</a></code> | <code>string</code> | \`AWS::EKS::Cluster.Name\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnClusterProps.property.version">Version</a></code> | <code>string</code> | \`AWS::EKS::Cluster.Version\`. |
@@ -16514,7 +16514,7 @@ public string RoleArn { get; set; }
 public IResolvable|(EncryptionConfigProperty|IResolvable)[] EncryptionConfig { get; set; }
 \`\`\`
 
-- *Type:* Amazon.CDK.IResolvable|<a href="#aws-cdk-lib.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a>|Amazon.CDK.IResolvable[]
+- *Type:* Amazon.CDK.IResolvable|(<a href="#aws-cdk-lib.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a>|Amazon.CDK.IResolvable)[]
 
 \`AWS::EKS::Cluster.EncryptionConfig\`.
 
@@ -16591,7 +16591,7 @@ new CfnFargateProfileProps {
 | --- | --- | --- |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfileProps.property.clusterName">ClusterName</a></code> | <code>string</code> | \`AWS::EKS::FargateProfile.ClusterName\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfileProps.property.podExecutionRoleArn">PodExecutionRoleArn</a></code> | <code>string</code> | \`AWS::EKS::FargateProfile.PodExecutionRoleArn\`. |
-| <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfileProps.property.selectors">Selectors</a></code> | <code>Amazon.CDK.IResolvable\\|<a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a>\\|Amazon.CDK.IResolvable[]</code> | \`AWS::EKS::FargateProfile.Selectors\`. |
+| <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfileProps.property.selectors">Selectors</a></code> | <code>Amazon.CDK.IResolvable\\|(<a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a>\\|Amazon.CDK.IResolvable)[]</code> | \`AWS::EKS::FargateProfile.Selectors\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfileProps.property.fargateProfileName">FargateProfileName</a></code> | <code>string</code> | \`AWS::EKS::FargateProfile.FargateProfileName\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfileProps.property.subnets">Subnets</a></code> | <code>string[]</code> | \`AWS::EKS::FargateProfile.Subnets\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfileProps.property.tags">Tags</a></code> | <code>Amazon.CDK.CfnTag[]</code> | \`AWS::EKS::FargateProfile.Tags\`. |
@@ -16632,7 +16632,7 @@ public string PodExecutionRoleArn { get; set; }
 public IResolvable|(SelectorProperty|IResolvable)[] Selectors { get; set; }
 \`\`\`
 
-- *Type:* Amazon.CDK.IResolvable|<a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a>|Amazon.CDK.IResolvable[]
+- *Type:* Amazon.CDK.IResolvable|(<a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a>|Amazon.CDK.IResolvable)[]
 
 \`AWS::EKS::FargateProfile.Selectors\`.
 
@@ -16733,7 +16733,7 @@ new CfnNodegroupProps {
 | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroupProps.property.remoteAccess">RemoteAccess</a></code> | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.RemoteAccessProperty">RemoteAccessProperty</a>\\|Amazon.CDK.IResolvable</code> | \`AWS::EKS::Nodegroup.RemoteAccess\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroupProps.property.scalingConfig">ScalingConfig</a></code> | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroup.ScalingConfigProperty">ScalingConfigProperty</a>\\|Amazon.CDK.IResolvable</code> | \`AWS::EKS::Nodegroup.ScalingConfig\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroupProps.property.tags">Tags</a></code> | <code>object</code> | \`AWS::EKS::Nodegroup.Tags\`. |
-| <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroupProps.property.taints">Taints</a></code> | <code>Amazon.CDK.IResolvable\\|<a href="#aws-cdk-lib.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a>\\|Amazon.CDK.IResolvable[]</code> | \`AWS::EKS::Nodegroup.Taints\`. |
+| <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroupProps.property.taints">Taints</a></code> | <code>Amazon.CDK.IResolvable\\|(<a href="#aws-cdk-lib.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a>\\|Amazon.CDK.IResolvable)[]</code> | \`AWS::EKS::Nodegroup.Taints\`. |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnNodegroupProps.property.version">Version</a></code> | <code>string</code> | \`AWS::EKS::Nodegroup.Version\`. |
 
 ---
@@ -16954,7 +16954,7 @@ public object Tags { get; set; }
 public IResolvable|(TaintProperty|IResolvable)[] Taints { get; set; }
 \`\`\`
 
-- *Type:* Amazon.CDK.IResolvable|<a href="#aws-cdk-lib.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a>|Amazon.CDK.IResolvable[]
+- *Type:* Amazon.CDK.IResolvable|(<a href="#aws-cdk-lib.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a>|Amazon.CDK.IResolvable)[]
 
 \`AWS::EKS::Nodegroup.Taints\`.
 
@@ -20806,7 +20806,7 @@ new SelectorProperty {
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty.property.namespace">Namespace</a></code> | <code>string</code> | \`CfnFargateProfile.SelectorProperty.Namespace\`. |
-| <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty.property.labels">Labels</a></code> | <code>Amazon.CDK.IResolvable\\|<a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.LabelProperty">LabelProperty</a>\\|Amazon.CDK.IResolvable[]</code> | \`CfnFargateProfile.SelectorProperty.Labels\`. |
+| <code><a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.SelectorProperty.property.labels">Labels</a></code> | <code>Amazon.CDK.IResolvable\\|(<a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.LabelProperty">LabelProperty</a>\\|Amazon.CDK.IResolvable)[]</code> | \`CfnFargateProfile.SelectorProperty.Labels\`. |
 
 ---
 
@@ -20830,7 +20830,7 @@ public string Namespace { get; set; }
 public IResolvable|(LabelProperty|IResolvable)[] Labels { get; set; }
 \`\`\`
 
-- *Type:* Amazon.CDK.IResolvable|<a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.LabelProperty">LabelProperty</a>|Amazon.CDK.IResolvable[]
+- *Type:* Amazon.CDK.IResolvable|(<a href="#aws-cdk-lib.aws_eks.CfnFargateProfile.LabelProperty">LabelProperty</a>|Amazon.CDK.IResolvable)[]
 
 \`CfnFargateProfile.SelectorProperty.Labels\`.
 
@@ -23337,7 +23337,7 @@ Check whether the given construct is a CfnResource.
 | <code><a href="#monocdk.aws_eks.CfnCluster.property.attrOpenIdConnectIssuerUrl">AttrOpenIdConnectIssuerUrl</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#monocdk.aws_eks.CfnCluster.property.resourcesVpcConfig">ResourcesVpcConfig</a></code> | <code><a href="#monocdk.aws_eks.CfnCluster.ResourcesVpcConfigProperty">ResourcesVpcConfigProperty</a>\\|Amazon.CDK.IResolvable</code> | \`AWS::EKS::Cluster.ResourcesVpcConfig\`. |
 | <code><a href="#monocdk.aws_eks.CfnCluster.property.roleArn">RoleArn</a></code> | <code>string</code> | \`AWS::EKS::Cluster.RoleArn\`. |
-| <code><a href="#monocdk.aws_eks.CfnCluster.property.encryptionConfig">EncryptionConfig</a></code> | <code>Amazon.CDK.IResolvable\\|<a href="#monocdk.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a>\\|Amazon.CDK.IResolvable[]</code> | \`AWS::EKS::Cluster.EncryptionConfig\`. |
+| <code><a href="#monocdk.aws_eks.CfnCluster.property.encryptionConfig">EncryptionConfig</a></code> | <code>Amazon.CDK.IResolvable\\|(<a href="#monocdk.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a>\\|Amazon.CDK.IResolvable)[]</code> | \`AWS::EKS::Cluster.EncryptionConfig\`. |
 | <code><a href="#monocdk.aws_eks.CfnCluster.property.kubernetesNetworkConfig">KubernetesNetworkConfig</a></code> | <code><a href="#monocdk.aws_eks.CfnCluster.KubernetesNetworkConfigProperty">KubernetesNetworkConfigProperty</a>\\|Amazon.CDK.IResolvable</code> | \`AWS::EKS::Cluster.KubernetesNetworkConfig\`. |
 | <code><a href="#monocdk.aws_eks.CfnCluster.property.name">Name</a></code> | <code>string</code> | \`AWS::EKS::Cluster.Name\`. |
 | <code><a href="#monocdk.aws_eks.CfnCluster.property.version">Version</a></code> | <code>string</code> | \`AWS::EKS::Cluster.Version\`. |
@@ -23530,7 +23530,7 @@ public string RoleArn { get; }
 public IResolvable|(EncryptionConfigProperty|IResolvable)[] EncryptionConfig { get; }
 \`\`\`
 
-- *Type:* Amazon.CDK.IResolvable|<a href="#monocdk.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a>|Amazon.CDK.IResolvable[]
+- *Type:* Amazon.CDK.IResolvable|(<a href="#monocdk.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a>|Amazon.CDK.IResolvable)[]
 
 \`AWS::EKS::Cluster.EncryptionConfig\`.
 
@@ -24020,7 +24020,7 @@ Check whether the given construct is a CfnResource.
 | <code><a href="#monocdk.aws_eks.CfnFargateProfile.property.tags">Tags</a></code> | <code>Amazon.CDK.TagManager</code> | \`AWS::EKS::FargateProfile.Tags\`. |
 | <code><a href="#monocdk.aws_eks.CfnFargateProfile.property.clusterName">ClusterName</a></code> | <code>string</code> | \`AWS::EKS::FargateProfile.ClusterName\`. |
 | <code><a href="#monocdk.aws_eks.CfnFargateProfile.property.podExecutionRoleArn">PodExecutionRoleArn</a></code> | <code>string</code> | \`AWS::EKS::FargateProfile.PodExecutionRoleArn\`. |
-| <code><a href="#monocdk.aws_eks.CfnFargateProfile.property.selectors">Selectors</a></code> | <code>Amazon.CDK.IResolvable\\|<a href="#monocdk.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a>\\|Amazon.CDK.IResolvable[]</code> | \`AWS::EKS::FargateProfile.Selectors\`. |
+| <code><a href="#monocdk.aws_eks.CfnFargateProfile.property.selectors">Selectors</a></code> | <code>Amazon.CDK.IResolvable\\|(<a href="#monocdk.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a>\\|Amazon.CDK.IResolvable)[]</code> | \`AWS::EKS::FargateProfile.Selectors\`. |
 | <code><a href="#monocdk.aws_eks.CfnFargateProfile.property.fargateProfileName">FargateProfileName</a></code> | <code>string</code> | \`AWS::EKS::FargateProfile.FargateProfileName\`. |
 | <code><a href="#monocdk.aws_eks.CfnFargateProfile.property.subnets">Subnets</a></code> | <code>string[]</code> | \`AWS::EKS::FargateProfile.Subnets\`. |
 
@@ -24176,7 +24176,7 @@ public string PodExecutionRoleArn { get; }
 public IResolvable|(SelectorProperty|IResolvable)[] Selectors { get; }
 \`\`\`
 
-- *Type:* Amazon.CDK.IResolvable|<a href="#monocdk.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a>|Amazon.CDK.IResolvable[]
+- *Type:* Amazon.CDK.IResolvable|(<a href="#monocdk.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a>|Amazon.CDK.IResolvable)[]
 
 \`AWS::EKS::FargateProfile.Selectors\`.
 
@@ -24666,7 +24666,7 @@ Check whether the given construct is a CfnResource.
 | <code><a href="#monocdk.aws_eks.CfnNodegroup.property.releaseVersion">ReleaseVersion</a></code> | <code>string</code> | \`AWS::EKS::Nodegroup.ReleaseVersion\`. |
 | <code><a href="#monocdk.aws_eks.CfnNodegroup.property.remoteAccess">RemoteAccess</a></code> | <code><a href="#monocdk.aws_eks.CfnNodegroup.RemoteAccessProperty">RemoteAccessProperty</a>\\|Amazon.CDK.IResolvable</code> | \`AWS::EKS::Nodegroup.RemoteAccess\`. |
 | <code><a href="#monocdk.aws_eks.CfnNodegroup.property.scalingConfig">ScalingConfig</a></code> | <code><a href="#monocdk.aws_eks.CfnNodegroup.ScalingConfigProperty">ScalingConfigProperty</a>\\|Amazon.CDK.IResolvable</code> | \`AWS::EKS::Nodegroup.ScalingConfig\`. |
-| <code><a href="#monocdk.aws_eks.CfnNodegroup.property.taints">Taints</a></code> | <code>Amazon.CDK.IResolvable\\|<a href="#monocdk.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a>\\|Amazon.CDK.IResolvable[]</code> | \`AWS::EKS::Nodegroup.Taints\`. |
+| <code><a href="#monocdk.aws_eks.CfnNodegroup.property.taints">Taints</a></code> | <code>Amazon.CDK.IResolvable\\|(<a href="#monocdk.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a>\\|Amazon.CDK.IResolvable)[]</code> | \`AWS::EKS::Nodegroup.Taints\`. |
 | <code><a href="#monocdk.aws_eks.CfnNodegroup.property.version">Version</a></code> | <code>string</code> | \`AWS::EKS::Nodegroup.Version\`. |
 
 ---
@@ -25009,7 +25009,7 @@ public ScalingConfigProperty|IResolvable ScalingConfig { get; }
 public IResolvable|(TaintProperty|IResolvable)[] Taints { get; }
 \`\`\`
 
-- *Type:* Amazon.CDK.IResolvable|<a href="#monocdk.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a>|Amazon.CDK.IResolvable[]
+- *Type:* Amazon.CDK.IResolvable|(<a href="#monocdk.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a>|Amazon.CDK.IResolvable)[]
 
 \`AWS::EKS::Nodegroup.Taints\`.
 
@@ -29146,7 +29146,7 @@ new CfnClusterProps {
 | --- | --- | --- |
 | <code><a href="#monocdk.aws_eks.CfnClusterProps.property.resourcesVpcConfig">ResourcesVpcConfig</a></code> | <code><a href="#monocdk.aws_eks.CfnCluster.ResourcesVpcConfigProperty">ResourcesVpcConfigProperty</a>\\|Amazon.CDK.IResolvable</code> | \`AWS::EKS::Cluster.ResourcesVpcConfig\`. |
 | <code><a href="#monocdk.aws_eks.CfnClusterProps.property.roleArn">RoleArn</a></code> | <code>string</code> | \`AWS::EKS::Cluster.RoleArn\`. |
-| <code><a href="#monocdk.aws_eks.CfnClusterProps.property.encryptionConfig">EncryptionConfig</a></code> | <code>Amazon.CDK.IResolvable\\|<a href="#monocdk.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a>\\|Amazon.CDK.IResolvable[]</code> | \`AWS::EKS::Cluster.EncryptionConfig\`. |
+| <code><a href="#monocdk.aws_eks.CfnClusterProps.property.encryptionConfig">EncryptionConfig</a></code> | <code>Amazon.CDK.IResolvable\\|(<a href="#monocdk.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a>\\|Amazon.CDK.IResolvable)[]</code> | \`AWS::EKS::Cluster.EncryptionConfig\`. |
 | <code><a href="#monocdk.aws_eks.CfnClusterProps.property.kubernetesNetworkConfig">KubernetesNetworkConfig</a></code> | <code><a href="#monocdk.aws_eks.CfnCluster.KubernetesNetworkConfigProperty">KubernetesNetworkConfigProperty</a>\\|Amazon.CDK.IResolvable</code> | \`AWS::EKS::Cluster.KubernetesNetworkConfig\`. |
 | <code><a href="#monocdk.aws_eks.CfnClusterProps.property.name">Name</a></code> | <code>string</code> | \`AWS::EKS::Cluster.Name\`. |
 | <code><a href="#monocdk.aws_eks.CfnClusterProps.property.version">Version</a></code> | <code>string</code> | \`AWS::EKS::Cluster.Version\`. |
@@ -29187,7 +29187,7 @@ public string RoleArn { get; set; }
 public IResolvable|(EncryptionConfigProperty|IResolvable)[] EncryptionConfig { get; set; }
 \`\`\`
 
-- *Type:* Amazon.CDK.IResolvable|<a href="#monocdk.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a>|Amazon.CDK.IResolvable[]
+- *Type:* Amazon.CDK.IResolvable|(<a href="#monocdk.aws_eks.CfnCluster.EncryptionConfigProperty">EncryptionConfigProperty</a>|Amazon.CDK.IResolvable)[]
 
 \`AWS::EKS::Cluster.EncryptionConfig\`.
 
@@ -29264,7 +29264,7 @@ new CfnFargateProfileProps {
 | --- | --- | --- |
 | <code><a href="#monocdk.aws_eks.CfnFargateProfileProps.property.clusterName">ClusterName</a></code> | <code>string</code> | \`AWS::EKS::FargateProfile.ClusterName\`. |
 | <code><a href="#monocdk.aws_eks.CfnFargateProfileProps.property.podExecutionRoleArn">PodExecutionRoleArn</a></code> | <code>string</code> | \`AWS::EKS::FargateProfile.PodExecutionRoleArn\`. |
-| <code><a href="#monocdk.aws_eks.CfnFargateProfileProps.property.selectors">Selectors</a></code> | <code>Amazon.CDK.IResolvable\\|<a href="#monocdk.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a>\\|Amazon.CDK.IResolvable[]</code> | \`AWS::EKS::FargateProfile.Selectors\`. |
+| <code><a href="#monocdk.aws_eks.CfnFargateProfileProps.property.selectors">Selectors</a></code> | <code>Amazon.CDK.IResolvable\\|(<a href="#monocdk.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a>\\|Amazon.CDK.IResolvable)[]</code> | \`AWS::EKS::FargateProfile.Selectors\`. |
 | <code><a href="#monocdk.aws_eks.CfnFargateProfileProps.property.fargateProfileName">FargateProfileName</a></code> | <code>string</code> | \`AWS::EKS::FargateProfile.FargateProfileName\`. |
 | <code><a href="#monocdk.aws_eks.CfnFargateProfileProps.property.subnets">Subnets</a></code> | <code>string[]</code> | \`AWS::EKS::FargateProfile.Subnets\`. |
 | <code><a href="#monocdk.aws_eks.CfnFargateProfileProps.property.tags">Tags</a></code> | <code>Amazon.CDK.CfnTag[]</code> | \`AWS::EKS::FargateProfile.Tags\`. |
@@ -29305,7 +29305,7 @@ public string PodExecutionRoleArn { get; set; }
 public IResolvable|(SelectorProperty|IResolvable)[] Selectors { get; set; }
 \`\`\`
 
-- *Type:* Amazon.CDK.IResolvable|<a href="#monocdk.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a>|Amazon.CDK.IResolvable[]
+- *Type:* Amazon.CDK.IResolvable|(<a href="#monocdk.aws_eks.CfnFargateProfile.SelectorProperty">SelectorProperty</a>|Amazon.CDK.IResolvable)[]
 
 \`AWS::EKS::FargateProfile.Selectors\`.
 
@@ -29406,7 +29406,7 @@ new CfnNodegroupProps {
 | <code><a href="#monocdk.aws_eks.CfnNodegroupProps.property.remoteAccess">RemoteAccess</a></code> | <code><a href="#monocdk.aws_eks.CfnNodegroup.RemoteAccessProperty">RemoteAccessProperty</a>\\|Amazon.CDK.IResolvable</code> | \`AWS::EKS::Nodegroup.RemoteAccess\`. |
 | <code><a href="#monocdk.aws_eks.CfnNodegroupProps.property.scalingConfig">ScalingConfig</a></code> | <code><a href="#monocdk.aws_eks.CfnNodegroup.ScalingConfigProperty">ScalingConfigProperty</a>\\|Amazon.CDK.IResolvable</code> | \`AWS::EKS::Nodegroup.ScalingConfig\`. |
 | <code><a href="#monocdk.aws_eks.CfnNodegroupProps.property.tags">Tags</a></code> | <code>object</code> | \`AWS::EKS::Nodegroup.Tags\`. |
-| <code><a href="#monocdk.aws_eks.CfnNodegroupProps.property.taints">Taints</a></code> | <code>Amazon.CDK.IResolvable\\|<a href="#monocdk.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a>\\|Amazon.CDK.IResolvable[]</code> | \`AWS::EKS::Nodegroup.Taints\`. |
+| <code><a href="#monocdk.aws_eks.CfnNodegroupProps.property.taints">Taints</a></code> | <code>Amazon.CDK.IResolvable\\|(<a href="#monocdk.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a>\\|Amazon.CDK.IResolvable)[]</code> | \`AWS::EKS::Nodegroup.Taints\`. |
 | <code><a href="#monocdk.aws_eks.CfnNodegroupProps.property.version">Version</a></code> | <code>string</code> | \`AWS::EKS::Nodegroup.Version\`. |
 
 ---
@@ -29627,7 +29627,7 @@ public object Tags { get; set; }
 public IResolvable|(TaintProperty|IResolvable)[] Taints { get; set; }
 \`\`\`
 
-- *Type:* Amazon.CDK.IResolvable|<a href="#monocdk.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a>|Amazon.CDK.IResolvable[]
+- *Type:* Amazon.CDK.IResolvable|(<a href="#monocdk.aws_eks.CfnNodegroup.TaintProperty">TaintProperty</a>|Amazon.CDK.IResolvable)[]
 
 \`AWS::EKS::Nodegroup.Taints\`.
 
@@ -33521,7 +33521,7 @@ new SelectorProperty {
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#monocdk.aws_eks.CfnFargateProfile.SelectorProperty.property.namespace">Namespace</a></code> | <code>string</code> | \`CfnFargateProfile.SelectorProperty.Namespace\`. |
-| <code><a href="#monocdk.aws_eks.CfnFargateProfile.SelectorProperty.property.labels">Labels</a></code> | <code>Amazon.CDK.IResolvable\\|<a href="#monocdk.aws_eks.CfnFargateProfile.LabelProperty">LabelProperty</a>\\|Amazon.CDK.IResolvable[]</code> | \`CfnFargateProfile.SelectorProperty.Labels\`. |
+| <code><a href="#monocdk.aws_eks.CfnFargateProfile.SelectorProperty.property.labels">Labels</a></code> | <code>Amazon.CDK.IResolvable\\|(<a href="#monocdk.aws_eks.CfnFargateProfile.LabelProperty">LabelProperty</a>\\|Amazon.CDK.IResolvable)[]</code> | \`CfnFargateProfile.SelectorProperty.Labels\`. |
 
 ---
 
@@ -33545,7 +33545,7 @@ public string Namespace { get; set; }
 public IResolvable|(LabelProperty|IResolvable)[] Labels { get; set; }
 \`\`\`
 
-- *Type:* Amazon.CDK.IResolvable|<a href="#monocdk.aws_eks.CfnFargateProfile.LabelProperty">LabelProperty</a>|Amazon.CDK.IResolvable[]
+- *Type:* Amazon.CDK.IResolvable|(<a href="#monocdk.aws_eks.CfnFargateProfile.LabelProperty">LabelProperty</a>|Amazon.CDK.IResolvable)[]
 
 \`CfnFargateProfile.SelectorProperty.Labels\`.
 
