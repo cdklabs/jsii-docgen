@@ -1153,7 +1153,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jsii/check-node@npm:1.500.0, @jsii/check-node@npm:^1.143.0":
+"@jsii/check-node@npm:1.501.0":
+  version: 1.501.0
+  resolution: "@jsii/check-node@npm:1.501.0"
+  dependencies:
+    chalk: "npm:^4.1.2"
+    semver: "npm:^7.8.6"
+  checksum: 10c0/e17c1aa645a48850e1a69518dd1c23feae898928aaad31d0c8c4eee33c6f00dec9f0fc6d1c90db2a52cc9125078e124f397c93356533620accd12328c5214043
+  languageName: node
+  linkType: hard
+
+"@jsii/check-node@npm:^1.143.0":
   version: 1.500.0
   resolution: "@jsii/check-node@npm:1.500.0"
   dependencies:
@@ -1170,10 +1180,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jsii/spec@npm:1.500.0, @jsii/spec@npm:^1.143.0, @jsii/spec@npm:^1.500.0":
-  version: 1.500.0
-  resolution: "@jsii/spec@npm:1.500.0"
-  checksum: 10c0/97d26ddd8659a8f490e958d2c6cec92b09a049b0face4532ae88448e21e4ef77cc8a47eadaae12bb4838d7ef876023aac04151e56ede76e7a88174e6abcdec85
+"@jsii/spec@npm:1.501.0, @jsii/spec@npm:^1.143.0, @jsii/spec@npm:^1.501.0":
+  version: 1.501.0
+  resolution: "@jsii/spec@npm:1.501.0"
+  checksum: 10c0/bc1e07643e091c852b2ebdd153bd12397dab6546d4df7d54b4dec692f5d1cf3257ae18ee665f746989b31a0bb9a151a94a086b36f4f3db41675936243c6ee2fb
   languageName: node
   linkType: hard
 
@@ -5009,7 +5019,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "jsii-docgen@workspace:."
   dependencies:
-    "@jsii/spec": "npm:^1.500.0"
+    "@jsii/spec": "npm:^1.501.0"
     "@stylistic/eslint-plugin": "npm:^2"
     "@types/fs-extra": "npm:^9.0.13"
     "@types/jest": "npm:^30"
@@ -5028,7 +5038,7 @@ __metadata:
     fs-extra: "npm:^10.1.0"
     jest: "npm:^30"
     jest-junit: "npm:^17"
-    jsii-reflect: "npm:^1.500.0"
+    jsii-reflect: "npm:^1.501.0"
     jsii-rosetta: "npm:^1.85.0 || ~5.0.14 || ~5.1.2 || ~5.2.0 || ~5.3.0 || ~5.4.0 || ~5.5.0 || ~5.6.0 || ~5.7.0 || ~5.8.0 || ~5.9.1 || ~6.0.0 || ~7.1.1"
     json-stream-stringify: "npm:^3.1.7"
     projen: "npm:^0.105.47"
@@ -5044,20 +5054,20 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"jsii-reflect@npm:^1.500.0":
-  version: 1.500.0
-  resolution: "jsii-reflect@npm:1.500.0"
+"jsii-reflect@npm:^1.501.0":
+  version: 1.501.0
+  resolution: "jsii-reflect@npm:1.501.0"
   dependencies:
-    "@jsii/check-node": "npm:1.500.0"
-    "@jsii/spec": "npm:1.500.0"
+    "@jsii/check-node": "npm:1.501.0"
+    "@jsii/spec": "npm:1.501.0"
     chalk: "npm:^4"
     fs-extra: "npm:^10.1.0"
-    oo-ascii-tree: "npm:^1.500.0"
+    oo-ascii-tree: "npm:^1.501.0"
     yargs: "npm:^17.7.3"
   bin:
     jsii-query: bin/jsii-query
     jsii-tree: bin/jsii-tree
-  checksum: 10c0/f23453c44f5567e74294ed7dcc23b1d116ac6c053a8565c2ef80b81b081017f2375c9d694cd6b66333d4308cb93b67f08d2bf7d80e4d68ff7d67ab637ce99818
+  checksum: 10c0/9942a24b7f344cd53435e7c1e49a1cd2ff26cfb610d781402cc05a3ca49412121c2af8a14b6f14aea72c2ddabbbf3a3adb00aa56dc9ae3d28bb4fbe8b6a81fcf
   languageName: node
   linkType: hard
 
@@ -5663,10 +5673,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"oo-ascii-tree@npm:^1.500.0":
-  version: 1.500.0
-  resolution: "oo-ascii-tree@npm:1.500.0"
-  checksum: 10c0/4adee79c241fc41fff90728bf3224cbe955d1b9d8f838adff9224ece454e3161c1fce0af8bf4f0c342572aa8fce4c931fde124f3f82bf15b757c6d31a0a398d5
+"oo-ascii-tree@npm:^1.501.0":
+  version: 1.501.0
+  resolution: "oo-ascii-tree@npm:1.501.0"
+  checksum: 10c0/52fe62fbb3f939fe0e870ae35102e3617723a41baaab42fe8e3b9b273311108800908bbe9a4fc10f8055ff76a643db780ba68a9220b447ab29596ba94a049834
   languageName: node
   linkType: hard
 
