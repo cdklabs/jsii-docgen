@@ -5462,7 +5462,7 @@ new ReplicationConfigurationProperty {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="/packages/@aws-cdk/aws-ecr/v/1.106.0/api/CfnReplicationConfiguration.ReplicationConfigurationProperty.property.rules?lang=python">Rules</a></code> | <code><a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a>\\|<a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a>\\|<a href="/packages/@aws-cdk/aws-ecr/v/99.99.99/api/CfnReplicationConfiguration.ReplicationRuleProperty?lang=python">ReplicationRuleProperty</a>[]</code> | \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`. |
+| <code><a href="/packages/@aws-cdk/aws-ecr/v/1.106.0/api/CfnReplicationConfiguration.ReplicationConfigurationProperty.property.rules?lang=python">Rules</a></code> | <code><a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a>\\|(<a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a>\\|<a href="/packages/@aws-cdk/aws-ecr/v/99.99.99/api/CfnReplicationConfiguration.ReplicationRuleProperty?lang=python">ReplicationRuleProperty</a>)[]</code> | \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`. |
 
 ---
 
@@ -5472,7 +5472,7 @@ new ReplicationConfigurationProperty {
 public IResolvable|(IResolvable|ReplicationRuleProperty)[] Rules { get; set; }
 \`\`\`
 
-- *Type:* <a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a>|<a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a>|<a href="/packages/@aws-cdk/aws-ecr/v/99.99.99/api/CfnReplicationConfiguration.ReplicationRuleProperty?lang=python">ReplicationRuleProperty</a>[]
+- *Type:* <a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a>|(<a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a>|<a href="/packages/@aws-cdk/aws-ecr/v/99.99.99/api/CfnReplicationConfiguration.ReplicationRuleProperty?lang=python">ReplicationRuleProperty</a>)[]
 
 \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`.
 
@@ -5550,7 +5550,7 @@ new ReplicationRuleProperty {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="/packages/@aws-cdk/aws-ecr/v/1.106.0/api/CfnReplicationConfiguration.ReplicationRuleProperty.property.destinations?lang=python">Destinations</a></code> | <code><a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a>\\|<a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a>\\|<a href="/packages/@aws-cdk/aws-ecr/v/99.99.99/api/CfnReplicationConfiguration.ReplicationDestinationProperty?lang=python">ReplicationDestinationProperty</a>[]</code> | \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`. |
+| <code><a href="/packages/@aws-cdk/aws-ecr/v/1.106.0/api/CfnReplicationConfiguration.ReplicationRuleProperty.property.destinations?lang=python">Destinations</a></code> | <code><a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a>\\|(<a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a>\\|<a href="/packages/@aws-cdk/aws-ecr/v/99.99.99/api/CfnReplicationConfiguration.ReplicationDestinationProperty?lang=python">ReplicationDestinationProperty</a>)[]</code> | \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`. |
 
 ---
 
@@ -5560,7 +5560,7 @@ new ReplicationRuleProperty {
 public IResolvable|(IResolvable|ReplicationDestinationProperty)[] Destinations { get; set; }
 \`\`\`
 
-- *Type:* <a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a>|<a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a>|<a href="/packages/@aws-cdk/aws-ecr/v/99.99.99/api/CfnReplicationConfiguration.ReplicationDestinationProperty?lang=python">ReplicationDestinationProperty</a>[]
+- *Type:* <a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a>|(<a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a>|<a href="/packages/@aws-cdk/aws-ecr/v/99.99.99/api/CfnReplicationConfiguration.ReplicationDestinationProperty?lang=python">ReplicationDestinationProperty</a>)[]
 
 \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`.
 
@@ -22089,7 +22089,7 @@ const replicationConfigurationProperty: ReplicationConfigurationProperty = { ...
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="/packages/@aws-cdk/aws-ecr/v/1.106.0/api/CfnReplicationConfiguration.ReplicationConfigurationProperty.property.rules?lang=python">rules</a></code> | <code><a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a> \\| <a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a> \\| <a href="/packages/@aws-cdk/aws-ecr/v/99.99.99/api/CfnReplicationConfiguration.ReplicationRuleProperty?lang=python">ReplicationRuleProperty</a>[]</code> | \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`. |
+| <code><a href="/packages/@aws-cdk/aws-ecr/v/1.106.0/api/CfnReplicationConfiguration.ReplicationConfigurationProperty.property.rules?lang=python">rules</a></code> | <code><a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a> \\| (<a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a> \\| <a href="/packages/@aws-cdk/aws-ecr/v/99.99.99/api/CfnReplicationConfiguration.ReplicationRuleProperty?lang=python">ReplicationRuleProperty</a>)[]</code> | \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`. |
 
 ---
 
@@ -22099,7 +22099,7 @@ const replicationConfigurationProperty: ReplicationConfigurationProperty = { ...
 public readonly rules: IResolvable | (IResolvable | ReplicationRuleProperty)[];
 \`\`\`
 
-- *Type:* <a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a> | <a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a> | <a href="/packages/@aws-cdk/aws-ecr/v/99.99.99/api/CfnReplicationConfiguration.ReplicationRuleProperty?lang=python">ReplicationRuleProperty</a>[]
+- *Type:* <a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a> | (<a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a> | <a href="/packages/@aws-cdk/aws-ecr/v/99.99.99/api/CfnReplicationConfiguration.ReplicationRuleProperty?lang=python">ReplicationRuleProperty</a>)[]
 
 \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`.
 
@@ -22172,7 +22172,7 @@ const replicationRuleProperty: ReplicationRuleProperty = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="/packages/@aws-cdk/aws-ecr/v/1.106.0/api/CfnReplicationConfiguration.ReplicationRuleProperty.property.destinations?lang=python">destinations</a></code> | <code><a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a> \\| <a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a> \\| <a href="/packages/@aws-cdk/aws-ecr/v/99.99.99/api/CfnReplicationConfiguration.ReplicationDestinationProperty?lang=python">ReplicationDestinationProperty</a>[]</code> | \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`. |
+| <code><a href="/packages/@aws-cdk/aws-ecr/v/1.106.0/api/CfnReplicationConfiguration.ReplicationRuleProperty.property.destinations?lang=python">destinations</a></code> | <code><a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a> \\| (<a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a> \\| <a href="/packages/@aws-cdk/aws-ecr/v/99.99.99/api/CfnReplicationConfiguration.ReplicationDestinationProperty?lang=python">ReplicationDestinationProperty</a>)[]</code> | \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`. |
 
 ---
 
@@ -22182,7 +22182,7 @@ const replicationRuleProperty: ReplicationRuleProperty = { ... }
 public readonly destinations: IResolvable | (IResolvable | ReplicationDestinationProperty)[];
 \`\`\`
 
-- *Type:* <a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a> | <a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a> | <a href="/packages/@aws-cdk/aws-ecr/v/99.99.99/api/CfnReplicationConfiguration.ReplicationDestinationProperty?lang=python">ReplicationDestinationProperty</a>[]
+- *Type:* <a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a> | (<a href="/packages/@aws-cdk/core/v/99.99.99/api/IResolvable?lang=python">IResolvable</a> | <a href="/packages/@aws-cdk/aws-ecr/v/99.99.99/api/CfnReplicationConfiguration.ReplicationDestinationProperty?lang=python">ReplicationDestinationProperty</a>)[]
 
 \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`.
 
@@ -26828,7 +26828,7 @@ new ReplicationConfigurationProperty {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationConfigurationProperty.property.rules">Rules</a></code> | <code><a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a>\\|<a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a>\\|<a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>[]</code> | \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`. |
+| <code><a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationConfigurationProperty.property.rules">Rules</a></code> | <code><a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a>\\|(<a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a>\\|<a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>)[]</code> | \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`. |
 
 ---
 
@@ -26838,7 +26838,7 @@ new ReplicationConfigurationProperty {
 public IResolvable|(IResolvable|ReplicationRuleProperty)[] Rules { get; set; }
 \`\`\`
 
-- *Type:* <a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a>|<a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a>|<a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>[]
+- *Type:* <a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a>|(<a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a>|<a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>)[]
 
 \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`.
 
@@ -26916,7 +26916,7 @@ new ReplicationRuleProperty {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty.property.destinations">Destinations</a></code> | <code><a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a>\\|<a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a>\\|<a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>[]</code> | \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`. |
+| <code><a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty.property.destinations">Destinations</a></code> | <code><a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a>\\|(<a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a>\\|<a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>)[]</code> | \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`. |
 
 ---
 
@@ -26926,7 +26926,7 @@ new ReplicationRuleProperty {
 public IResolvable|(IResolvable|ReplicationDestinationProperty)[] Destinations { get; set; }
 \`\`\`
 
-- *Type:* <a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a>|<a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a>|<a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>[]
+- *Type:* <a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a>|(<a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a>|<a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>)[]
 
 \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`.
 
@@ -43455,7 +43455,7 @@ const replicationConfigurationProperty: ReplicationConfigurationProperty = { ...
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationConfigurationProperty.property.rules">rules</a></code> | <code><a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a> \\| <a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a> \\| <a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>[]</code> | \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`. |
+| <code><a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationConfigurationProperty.property.rules">rules</a></code> | <code><a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a> \\| (<a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a> \\| <a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>)[]</code> | \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`. |
 
 ---
 
@@ -43465,7 +43465,7 @@ const replicationConfigurationProperty: ReplicationConfigurationProperty = { ...
 public readonly rules: IResolvable | (IResolvable | ReplicationRuleProperty)[];
 \`\`\`
 
-- *Type:* <a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a> | <a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a> | <a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>[]
+- *Type:* <a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a> | (<a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a> | <a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty">ReplicationRuleProperty</a>)[]
 
 \`CfnReplicationConfiguration.ReplicationConfigurationProperty.Rules\`.
 
@@ -43538,7 +43538,7 @@ const replicationRuleProperty: ReplicationRuleProperty = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty.property.destinations">destinations</a></code> | <code><a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a> \\| <a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a> \\| <a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>[]</code> | \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`. |
+| <code><a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationRuleProperty.property.destinations">destinations</a></code> | <code><a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a> \\| (<a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a> \\| <a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>)[]</code> | \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`. |
 
 ---
 
@@ -43548,7 +43548,7 @@ const replicationRuleProperty: ReplicationRuleProperty = { ... }
 public readonly destinations: IResolvable | (IResolvable | ReplicationDestinationProperty)[];
 \`\`\`
 
-- *Type:* <a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a> | <a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a> | <a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>[]
+- *Type:* <a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a> | (<a href="#custom-@aws-cdk/core.IResolvable">IResolvable</a> | <a href="#custom-@aws-cdk/aws-ecr.CfnReplicationConfiguration.ReplicationDestinationProperty">ReplicationDestinationProperty</a>)[]
 
 \`CfnReplicationConfiguration.ReplicationRuleProperty.Destinations\`.
 
